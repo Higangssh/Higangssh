@@ -25,6 +25,13 @@
 - Invisible meeting transcription and summaries, like Otter.ai but open source
 - Python · MIT License
 
+**[hyperbutler](https://github.com/Higangssh/hyperbutler)** — Docker-compatible engine for Windows, without WSL
+[![GitHub stars](https://img.shields.io/github/stars/Higangssh/hyperbutler)](https://github.com/Higangssh/hyperbutler)
+[![Release](https://img.shields.io/github/v/release/Higangssh/hyperbutler)](https://github.com/Higangssh/hyperbutler/releases)
+- Runs Docker, Compose, and MCP tools on Windows 11 without Docker Desktop or WSL
+- Lightweight VM with automatic disk reclamation and fast `C:\\` bind mounts
+- Go · Apache-2.0 License
+
 **[winclipshot](https://github.com/Higangssh/winclipshot)** — Paste screenshots into Windows terminals as file paths
 [![GitHub stars](https://img.shields.io/github/stars/Higangssh/winclipshot)](https://github.com/Higangssh/winclipshot)
 [![Release](https://img.shields.io/github/v/release/Higangssh/winclipshot)](https://github.com/Higangssh/winclipshot/releases)
@@ -51,9 +58,9 @@
 
 | Project | PR | Description |
 |---|---|---|
-| **[MCP Servers](https://github.com/modelcontextprotocol/servers)** (91.7k+ ⭐) | [#2932](https://github.com/modelcontextprotocol/servers/pull/2932) ✅ | Fixed Docker build failures |
-| **[GitHub MCP Server](https://github.com/github/github-mcp-server)** (34.1k+ ⭐) | [#1305](https://github.com/github/github-mcp-server/pull/1305) ✅ | Added state metadata to `get_discussion` tool |
-| **[Claude Code Templates](https://github.com/davila7/claude-code-templates)** (33.0k+ ⭐) | [#107](https://github.com/davila7/claude-code-templates/pull/107), [#118](https://github.com/davila7/claude-code-templates/pull/118) ✅ | Fixed Windows cross-platform compatibility |
+| **[MCP Servers](https://github.com/modelcontextprotocol/servers)** (91.8k+ ⭐) | [#2932](https://github.com/modelcontextprotocol/servers/pull/2932) ✅ | Fixed Docker build failures |
+| **[GitHub MCP Server](https://github.com/github/github-mcp-server)** (34.3k+ ⭐) | [#1305](https://github.com/github/github-mcp-server/pull/1305) ✅ | Added state metadata to `get_discussion` tool |
+| **[Claude Code Templates](https://github.com/davila7/claude-code-templates)** (33.2k+ ⭐) | [#107](https://github.com/davila7/claude-code-templates/pull/107), [#118](https://github.com/davila7/claude-code-templates/pull/118) ✅ | Fixed Windows cross-platform compatibility |
 | **[Hono.js](https://github.com/honojs/hono)** (32.8k+ ⭐) | [#4479](https://github.com/honojs/hono/pull/4479), [#4471](https://github.com/honojs/hono/issues/4471) 🔒 | Identified CORS cache poisoning risk and submitted fix |
 | **[TOON](https://github.com/toon-format/toon)** (25.6k+ ⭐) | [#51](https://github.com/toon-format/toon/pull/51) ✅ | Added `--stats` flag for token savings visualization |
 | **[SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework)** (23.9k+ ⭐) | [#214](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/214) ✅ | Code cleanup |
