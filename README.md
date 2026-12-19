@@ -66,5 +66,3 @@
 | **[SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework)** (24.0k+ ⭐) | [#214](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/214) ✅ | Code cleanup |
 | **[TypeScript-Eslint](https://github.com/typescript-eslint/typescript-eslint)** (16.5k+ ⭐) | [#11764](https://github.com/typescript-eslint/typescript-eslint/pull/11764) ✅ | Fixed `restrict-template-expressions` for LSP compliance |
 | **[lakeFS](https://github.com/treeverse/lakeFS)** (5.6k+ ⭐) | [#9874](https://github.com/treeverse/lakeFS/pull/9874) ✅ | Added `--all` and `--repo` flags to `kv dump` |
-| **[acorn-final-be](https://github.com/cloudchamb3r/acorn-final-be)** (0 ⭐) | [#77](https://github.com/cloudchamb3r/acorn-final-be/pull/77) ✅ | Added membership checks to prevent duplicate channel joins |
-| **[Animalls](https://github.com/cloudchamb3r/Animalls)** (0 ⭐) | [#123](https://github.com/cloudchamb3r/Animalls/pull/123) ✅ | Restricted review controls to signed-in users and review authors in the UI |
